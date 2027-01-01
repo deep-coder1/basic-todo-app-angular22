@@ -1,5 +1,9 @@
 import { Component, computed, effect, signal } from '@angular/core';
-interface Todo { id: number; title: string; done: boolean; }
+interface Todo {
+  id: number;
+  title: string;
+  done: boolean;
+}
 
 @Component({
   selector: 'app-root',
@@ -27,4 +31,9 @@ export class App {
     this.todos.update((list) => [...list, { id: Date.now(), title, done: false }]);
     box.value = '';
   }
+
+  toggle(id: number) {
+    this.todos.update((list) => list.map((t) => (t.id === id ? { ...t, done: !t.done } : t)));
+  }
 }
+
