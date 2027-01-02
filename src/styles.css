@@ -1,1 +1,21 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+button,
+input,
+select {
+  font: inherit;
+  padding: 0.4rem 0.7rem;
+  margin: 0.2rem;
+}
+.error {
+  color: #b00020;
+}
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
